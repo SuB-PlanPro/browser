@@ -107,8 +107,8 @@ jobs:
         tar xf cef.tar.bz2 $VERSION/LICENSE.txt $VERSION/Resources --strip-components 1
         tar xf cef.tar.bz2 $VERSION/Release/libcef.lib --strip-components 2
         tar xf cef.tar.bz2 --wildcards $VERSION/Release/*.dll --wildcards $VERSION/Release/*.bin --strip-components 2
-        cp -r *.dll *.bin Resources/* LICENSE.txt ../../java/org.eclipse.set.browser.lib/res
-        ls -avl ../../java/org.eclipse.set.browser.lib/res
+        cp -r *.dll *.bin Resources/* LICENSE.txt ../../java/org.eclipse.set.browser.cef.win32/res/cef
+        ls -avl ../../java/org.eclipse.set.browser.cef.win32/res/cef
       working-directory: cef/Release
 
     - name: Fetch Rust binaries
